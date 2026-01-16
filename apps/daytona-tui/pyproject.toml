@@ -1,0 +1,29 @@
+[project]
+name = "daytona-manager"
+version = "0.1.0"
+description = "Textual TUI for managing Daytona sandboxes with AI agent images"
+authors = [
+    {name = "Antonio Reid", email = "read.musik@gmail.com"}
+]
+dependencies = [
+    "daytona-sdk>=0.16.0",
+    "textual>=0.40.0",
+    "typer[all]>=0.9.0",
+    "rich>=13.0.0",
+    "docker>=6.1.0",
+    "asyncio>=3.4.3",
+]
+requires-python = ">=3.9"
+readme = "README.md"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+
+[tool.pdm]
+distribution = true
+
+[tool.pdm.scripts]
+start = "python -m daytona_tui.app"
